@@ -4,3 +4,5 @@ Minggu Keenam : Membuat daftar musik pilihan.
 Minggu Ketujuh : Membuat component upload dan delete musik.
 Minggu Kedelapan : Membuat tampilan admin.
 Minggu Kesembilan dan seterusnya menyusul....
+
+![Halaman Awal](https://drive.google.com/drive/u/0/recent)
